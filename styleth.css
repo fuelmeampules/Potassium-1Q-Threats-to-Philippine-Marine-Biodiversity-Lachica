@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+        background-image: linear-gradient(rgb(31, 121, 156), rgb(1, 24, 74));
+        background-size: 1264px 1500px;
+        background-position: relative;
+}
+    @font-face{
+        font-family: "Jackgo";
+        src: url("Jackgo-8OOaA.otf");
+    }
+
+
+.banner img {
+    width: 1280px;
+    height: 170px;
+    position: absolute;
+    border-bottom: 5px solid #1A3346;
+}
+.banner h1 {
+    font-family: 'Jackgo';
+    color: #02364a;
+    font-size: 56px;
+    position: absolute;
+    bottom: 499px;
+    left: 16px;
+}
+
+.tohome button {
+    background-color: #B3CFE5;
+    border-radius: 25px;
+    text-align: center;
+    word-spacing: 7px;
+    border: none;
+    padding: 15px 10px;
+    font-family: 'Jackgo';
+    margin-top: 90px;
+    margin-left: 1145px;
+    margin-bottom: 10px;
+    position: absolute;
+}
+
+    .clim img {
+        align-items: left;
+        width: 300px;
+        height: 250px;
+        border: 2px solid #B3CFE5;
+        margin-left: 18px;
+        margin-top: 225px;
+    }
+    
+    .clim p {
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 13px;
+        color:#B3CFE5;
+        position: absolute;
+        top: 265px;
+        margin-left: 345px;
+        display: block;
+            text-align: justify;
+            width: 900px;
+    }
+        .clim h3 {
+            font-family: 'Jackgo';
+            color: #243960; 
+            font-size: 30px;
+            position: absolute;
+            top: 200px;
+            margin-left: 345px;
+        }
+        .clim ol {
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 13px;
+            color:#B3CFE5;
+            position: absolute;
+            top: 350px;
+            margin-left: 378px;
+        }
+
+    
+
+        .towater button {
+            background-color: #B3CFE5;
+            border-radius: 25px;
+            text-align: center;
+            word-spacing: 7px;
+            border: none;
+            padding: 15px 10px;
+            font-family: 'Jackgo';
+            margin-top: 572px;
+            margin-left: 990px;
+            margin-bottom: 10px;
+            position: absolute;
+        }
+
+        .todec button {
+            background-color: #B3CFE5;
+            border-radius: 25px;
+            text-align: center;
+            word-spacing: 7px;
+            border: none;
+            padding: 15px 10px;
+            font-family: 'Jackgo';
+            margin-top: 572px;
+            margin-left: 750px;
+            margin-bottom: 10px;
+            position: absolute;
+        }

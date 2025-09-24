@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+   @font-face{
+        font-family: "Jackgo";
+        src: url("Jackgo-8OOaA.otf");
+    }
+
+
+.home img {
+    width:1265px;
+    height:315px;
+    padding: none;
+    position:relative;
+    border-bottom: 5px solid #1A3346;
+}
+.maintext h1 {
+ font-family: 'Jackgo';
+    color: #02364a;
+    font-size: 65px;
+    position:absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+    .topico img{
+        width:250px;
+        height:250px;
+        position: relative;
+        top: 100px;
+        left: 100px;
+        border: 4px solid #050f18;
+        border-radius: 25px;
+    }
+
+body {
+    background-image: linear-gradient(rgb(31, 121, 156), rgb(1, 24, 74));
+    background-size: 1264px 1264px;
+    background-position: relative;
+}
+.author img {
+    width: 150px;
+    height: 150px;
+    top: 1110px;
+    left: 1115px;
+    border: none;
+    position: absolute;
+}
+    .topico button {
+        background-color: #B3CFE5;
+        border-radius: 25px;
+        text-align: center;
+        word-spacing: 7px;
+        border: none;
+        padding: 15px 10px;
+        font-family: 'Jackgo';
+        position: absolute;
+        top: 115%;
+        margin-left: -155px;
+        font-size: 17px;
+    }
+
+.shrimp {
+    width: 250px;
+    height: 100px;
+    top: -100px;
+    left: -100px;
+    position: absolute;
+    border: none;
+}
+
+    .topictw img{
+        width:248px;
+        height:248px;
+        position: relative;
+        top: -160px;
+        left: 500px;
+        border: 4px solid #050f18;
+        border-radius: 25px;
+    }
+    
+    .topictw button {
+        background-color: #B3CFE5;
+        border-radius: 25px;
+        text-align: center;
+        word-spacing: 7px;
+        border: none;
+        padding: 15px 65px;
+        font-family: 'Jackgo';
+        position: absolute;
+        top: 115%;
+        margin-left: 250px;
+        font-size: 17px;
+    }
+
+        .topicth img{
+            width:248px;
+            height:248px;
+            position: relative;
+            top: -420px;
+            left: 895px;
+            border: 4px solid #050f18;
+            border-radius: 25px;
+        }
+
+        .topicth button {
+            background-color: #B3CFE5;
+            border-radius: 25px;
+            text-align: center;
+            word-spacing: 7px;
+            border: none;
+            padding: 15px 65px;
+            font-family: 'Jackgo';
+            position: absolute;
+            top: 115%;
+            margin-left: 645px;
+            font-size: 17px;
+        }
+.desc {
+    font-family: 'Jackgo';
+    position: absolute;
+    color:#B3CFE5;
+    font-size: 17px;
+    text-align: center;
+    display:block;
+        width: 978px;
+        margin-left: 10px;
+        padding-bottom: none;
+        top: 986px;
+    word-spacing: 5px;
+    line-height: 1.8;
+}

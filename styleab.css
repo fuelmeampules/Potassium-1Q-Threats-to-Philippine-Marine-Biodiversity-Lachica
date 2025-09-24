@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+        background-image: linear-gradient(rgb(31, 121, 156), rgb(1, 24, 74));
+        background-size: 1264px 1500px;
+        background-position: relative;
+}
+    @font-face{
+        font-family: "Jackgo";
+        src: url("Jackgo-8OOaA.otf");
+    }
+
+
+
+
+
+
+
+
+
+    .back button {
+        background-color: #B3CFE5;
+        border-radius: 25px;
+        text-align: center;
+        word-spacing: 7px;
+        border: none;
+        padding: 15px 10px;
+        font-family: 'Jackgo';
+        margin-top: 90px;
+        margin-left: 1130px;
+        margin-top: 20px;
+        position: absolute;
+        border: 2px solid #243960;
+        border-radius: 25px;
+    }
+
+.main {
+    background-color: #d6ebf3;
+    border: 10px solid #1A3346;
+    padding: 10px;
+    margin: 20px;
+    width: 1200px;
+    height: 250px; 
+}
+    .main h3  {
+        font-family: 'Jackgo';
+        color:#243960;
+        font-size: 30px;
+        margin-left: 265px;
+        position: absolute;
+        margin-top: px;
+    }
+    .main p{
+        font-size: 15px;
+        text-align:left;
+        width: 900px;
+        margin-left: 265px;
+        position: absolute;
+        margin-top: 100px;
+    }
+    .main img {
+        border: 2px solid #1A3346;
+        width: 225px;
+        height: 200px;
+        margin-top: 25px;
+        margin-left: 15px;
+        position: absolute;
+    }
